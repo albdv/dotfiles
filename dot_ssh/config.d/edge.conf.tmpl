@@ -2,7 +2,7 @@ Host switch
 	HostName 192.168.10.2
 
 Host switch switch.home.arpa 192.168.10.2 fd15:aaa7:aeda:10::2
-        User alebedev
+        User {{ .chezmoi.username }}
         PubkeyAuthentication no
         PasswordAuthentication yes
         PreferredAuthentications password
@@ -17,7 +17,7 @@ Host router-ts
         HostName 100.112.26.89
 
 Host router router-ts router.home.arpa 192.168.10.1 100.112.26.89 fd15:aaa7:aeda:10::1
-        User alebedev
+        User {{ .chezmoi.username }}
         IdentityFile ~/.ssh/edgerouter
         IdentitiesOnly yes
         PasswordAuthentication no
