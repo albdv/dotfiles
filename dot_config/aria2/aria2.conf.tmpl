@@ -1,0 +1,11 @@
+dir={{ .chezmoi.homeDir }}/Downloads
+continue=true
+max-concurrent-downloads=5
+
+enable-rpc=true
+rpc-listen-port=6800
+rpc-listen-all=false
+
+input-file={{ .chezmoi.homeDir }}/.config/aria2/session.txt
+save-session={{ .chezmoi.homeDir }}/.config/aria2/session.txt
+save-session-interval=60
